@@ -1,0 +1,5 @@
+[default]
+temp_dir = "temp/"
+
+[default.limits]
+string = "10 MiB"
